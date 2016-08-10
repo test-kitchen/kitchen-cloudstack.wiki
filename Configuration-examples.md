@@ -17,6 +17,8 @@ driver_config:
   cloudstack_zone_id: [ZONE ID]
   cloudstack_serviceoffering_id: [INSTANCE SERVICE OFFERING ID]
   cloudstack_network_id: [NETWORK ID FOR ISOLATED,SHARED OR VPC NETWORKS]
+  cloudstack_userdata: "#cloud-config\npackages:\n - htop\n"
+  cloudstack_project_id: [PROJECT_ID]
 
 provisioner:
   name: chef_solo
